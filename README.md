@@ -9,6 +9,12 @@ Data source: https://pacificdatavizchallenge.org/
 
 3) Papua New Guinea, Kiribati and Samoa saw an ~11-16% increase in the proportion of their population using drinking water services from 2001-2020. On the other hand, Solomon Islands and French Polynesia saw some of the biggest *decreases* in service usage, a 11.44% and 8.51% change accordingly, putting these countries' populations at risk of consuming water from freshwater lenses and shallow underground wells that become contaminated by saltwater.
 
+## Next Research Steps
+What do the Solomon Islands and French Poly territories do to get most of their drinking water, and just how much of an impact do rising sea levels have on those water sources for two territories which are the most vulnerable? Are there any articles out there  that already cover their struggle with contamination? 
+
+Solomon Islands had one of the biggest net increases in sea level rise over the years, at 1.7 meters (French Polynesia at 1.1). Along with potential drinking water contamination, sea water's encroachment on the coastline, leading to settlement disruption and forced movement, adds more to this story, which can serve as an example of climate change impacts on the Pacific.
+
+
 ## Currently Used Dataset Descriptions
 
 1) sea_level_anomalies - the difference between observed sea surface height and the 1993-2012 long-term reference baseline. Rising sea levels lead to contamination of water sources and coastline erosion.
