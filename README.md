@@ -3,11 +3,22 @@ This project explores datasets that pertain to climate change effects in the Pac
 Data source: https://pacificdatavizchallenge.org/
 
 ## Findings
-1) Beginning 2007, most territories encountered a 10cm yearly rise in sea water levels. Only for a few years after 2007 do sea levels show a half to slowing in their rise- after that, years 2017-2023 show 7 years of a consistent increase across territories.
+Across 21 Pacific territories, median sea level change went from being around 0 before the year 2007, up to a 10 centimeters per year increase in water levels after that, and aside from a few years, sea level rise was consistently present. This was especially true between 2017-2023, showing 7 years of a consistent 10 centimeter rise in yearly water levels across most of the areas.
 
-2) Over the span of 31 years, all pacific regions experienced a net increase in sea level rise. The highest overall sea level rise since 1992 was observed for Niue, Solomon Islands, and Tonga at 1.7 meters (5'7") over 31 years, about the height of an adult person, and ~1.5x higher than the least impacted territories at 1.1 meters (3'7"), about the height of a 6 year old child.
+Over the span of 31 years, all pacific regions experienced a net increase in sea level rise. The highest overall sea level rise since 1992 was observed for Niue, Solomon Islands, and Tonga at 1.7 meters (5'7") over 31 years, about the height of an adult person, and ~1.5x higher than the least impacted territories at 1.1 meters (3'7"), about the height of a 6 year old child.
 
-3) Papua New Guinea, Kiribati and Samoa saw an ~11-16% increase in the proportion of their population using drinking water services from 2001-2020. On the other hand, Solomon Islands and French Polynesia saw some of the biggest *decreases* in service usage, a 11.44% and 8.51% change accordingly, putting these countries' populations at risk of consuming water from freshwater lenses and shallow underground wells that become contaminated by saltwater.
+What this means is that in a span of 3 decades, buildings become uninhabitable due to the encroaching water line and flood risks, and kids lose their childhood home.
+
+Regarding drinking water access, there are a few factors at play here: 
+1) Territories are seeing rising sea levels, endangering their drinking water sources.
+2) Safely managed drinking water source usage indicates people have access to them. 
+3) Some of these territories have shown increases in accessing safe water, some have shown decreases.
+	
+Papua New Guinea, Kiribati and Samoa saw an ~11-16% increase in the proportion of their population using drinking water services from 2001-2020. The reason is unclear.
+
+On the other hand, Solomon Islands and French Polynesia saw some of the biggest decreases in usage, a 11.44% and 8.51% change respectively. This is especially worrying for the Solomon Islands, who have had the highest sighted sea level rise of 5 feet and 7 inches over 31 years.
+
+The question then is, where are Solomon Islands residents getting accessible, uncontaminated drinking water?
 
 ## Next Research Steps
 What do the Solomon Islands and French Poly territories do to get most of their drinking water, and just how much of an impact do rising sea levels have on those water sources for two territories which are the most vulnerable? Are there any articles out there  that already cover their struggle with contamination? 
