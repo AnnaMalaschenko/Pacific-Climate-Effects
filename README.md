@@ -28,10 +28,9 @@ Solomon Islands had one of the biggest net increases in sea level rise over the 
 
 ## Currently Used Dataset Descriptions
 
-1) sea_level_anomalies - the difference between observed sea surface height and the 1993-2012 long-term reference baseline. Rising sea levels lead to contamination of water sources and coastline erosion.
-2) clean_water - Proportion of population using safely managed drinking water services. An improved drinking water source which is accessible on premises, available when needed and free from faecal and priority chemical contamination. ‘Improved’ drinking water sources include: piped supplies, boreholes and tubewells, protected dug wells, protected springs, rainwater, water kiosks, and packaged and delivered water. An increase in using this service means more people are accessing clean, safe water, while also putting strain on existing service capacity. A decrease in observed values would indicate less of the population is using the services, and is at risk of getting water from contaminated sources.
-3) Rainfall index - precipitation anomalies - monthly precipitation values are summed to obtain annual totals per country.
-### Other potential datasets to utilize:
+1) Sea Level Anomalies: the difference between observed sea surface height and the 1993-2012 long-term reference baseline. Rising sea levels lead to contamination of water sources and coastline erosion.
+2) Clean Water and Sanitation: Proportion of population using safely managed drinking water services. An improved drinking water source which is accessible on premises, available when needed and free from faecal and priority chemical contamination. ‘Improved’ drinking water sources include: piped supplies, boreholes and tubewells, protected dug wells, protected springs, rainwater, water kiosks, and packaged and delivered water. An increase in using this service means more people are accessing clean, safe water, while also putting strain on existing service capacity. A decrease in observed values would indicate less of the population is using the services, and is at risk of getting water from contaminated sources.
+3) Precipitation anomalies: monthly precipitation values are summed to obtain annual totals per country.
 
 
 ## Data Source
