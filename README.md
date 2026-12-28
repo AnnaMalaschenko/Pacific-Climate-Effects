@@ -1,6 +1,20 @@
 ## Project Summary
-This project explores datasets that pertain to climate change effects in the Pacific.
-Data source: https://pacificdatavizchallenge.org/
+This project analyzes datasets to get insights into climate change in the Pacific territories.
+
+## Repository Structure
+```
+Pacific-Climate-Effects/
+├── data/
+│   ├── clean_water.csv                  # Use of safely managed drinking water services
+│   ├── rainfall_anomalies.csv           # Precipitation anomalies
+│   └── sea_level_anomalies.csv          # Sea level anomalies
+├── notebooks/
+│   ├── eda_rainfall.ipynb               # Rainfall exploratory analysis
+│   ├── eda_sea_level_anomalies.ipynb    # Sea level exploratory analysis
+│   └── eda_water_services.ipynb         # Drinking water services exploratory analysis
+├── pacific sea level rise.pdf           # Findings slides
+└── README.md
+```
 
 ## Findings
 Across 21 Pacific territories, median sea level change went from being around 0 before the year 2007, up to a 10 centimeters per year increase in water levels after that, and aside from a few years, sea level rise was consistently present. This was especially true between 2017-2023, showing 7 years of a consistent 10 centimeter rise in yearly water levels across most of the areas.
