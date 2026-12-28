@@ -32,9 +32,12 @@ Solomon Islands had one of the biggest net increases in sea level rise over the 
 2) clean_water - Proportion of population using safely managed drinking water services. An improved drinking water source which is accessible on premises, available when needed and free from faecal and priority chemical contamination. ‘Improved’ drinking water sources include: piped supplies, boreholes and tubewells, protected dug wells, protected springs, rainwater, water kiosks, and packaged and delivered water. An increase in using this service means more people are accessing clean, safe water, while also putting strain on existing service capacity. A decrease in observed values would indicate less of the population is using the services, and is at risk of getting water from contaminated sources.
 3) Rainfall index - precipitation anomalies - monthly precipitation values are summed to obtain annual totals per country.
 ### Other potential datasets to utilize:
-2) Coastline - demonstrate erosion .
 
 
-## Datasets
+## Data Source
 
-Rainfall Anomolies - The reference period mean (1991-2020) is calculated for each country, and anomalies are computed as the difference between annual totals and reference mean. The Standard Error of the Mean of monthly precipitation within each year is calculated as an uncertainty metric.
+The data that was used is found in the data folder in this repository, in the form of csv files. It can also be downloaded from the following links:
+
+1) Sea Level Anomalies: https://stats.pacificdata.org/vis?lc=en&df[ds]=SPC2&df[id]=DF_CLIMATE_CHANGE&df[ag]=SPC&df[vs]=1.0&av=true&dq=A.SEA_LVL.&pd=,&to[TIME_PERIOD]=false
+2) Clean Water and Sanitation: https://stats.pacificdata.org/vis?lc=en&df[ds]=ds%3ASPC2&df[id]=DF_SDG_06&df[ag]=SPC&df[vs]=3.0&dq=A.SH_H2O_SAFE...._T.....&pd=,&to[TIME_PERIOD]=false 
+3) Precipitation anomalies: https://stats.pacificdata.org/vis?lc=en&df[ds]=SPC2&df[id]=DF_CLIMATE_CHANGE&df[ag]=SPC&df[vs]=1.0&av=true&dq=A.RAIN_ANOM.&pd=,&to[TIME_PERIOD]=false 
